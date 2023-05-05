@@ -1,0 +1,1 @@
+Welcome to the ASSIGNMENT-FOR-CONSTRUCTION-CO wiki!
